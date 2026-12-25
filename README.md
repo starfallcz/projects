@@ -144,7 +144,7 @@ When you report a bug, please include the project name and version, your browser
 <br>
  
 <sub>
-Ghosty and Orbit are independent extensions and are not affiliated with, endorsed by or connected to Instagram or Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.
+Ghosty and Orbit are independent extensions and are not affiliated with, endorsed by or connected to Instagram or Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.<br>
 This repository only presents the projects. It does not contain their source code.
 </sub>
  
